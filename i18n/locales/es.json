@@ -1,0 +1,232 @@
+{
+  "login": "Entrar",
+  "search": "Buscar ...",
+  "name": "Resortes Zar",
+  "nav": {
+    "home": "Inicio",
+    "governance": "Gobierno",
+    "about": "Sobre Zar",
+    "mission": "Misión",
+    "vision": "Visión",
+    "values": "Valores",
+    "policy": "Política",
+    "management": "Dirección",
+    "news": "Noticias",
+    "products": "Productos",
+    "featuredProducts": "Destacados",
+    "tehranProducts": "Zar Teherán",
+    "golpayeganProducts": "Zar Golpayegan",
+    "sistanProducts": "Zar Sistán",
+    "technology": "Tecnología",
+    "rd": "I+D",
+    "machinery": "Maquinaria",
+    "quality": "Calidad",
+    "lab": "Laboratorio",
+    "qualitySystems": "Sistemas de Calidad",
+    "certificates": "Certificados",
+    "training": "Formación",
+    "articles": "Artículos",
+    "internship": "Prácticas",
+    "agency": "Distribuidor",
+    "contact": "Contacto",
+    "voice": "Cliente",
+    "responsibility": "Responsabilidad",
+    "csr": "Responsabilidad Social"
+  },
+  "footer": {
+    "brand": {
+      "name": "Resortes Zar",
+      "slogan": "Eslogan de la Empresa",
+      "description": "Aquí se coloca una breve descripción de las actividades, servicios y objetivos de la empresa para que los usuarios conozcan mejor su marca.",
+      "address": "Calle Azadi 123, Teherán"
+    },
+    "quickLinks": {
+      "title": "Enlaces Rápidos",
+      "links": {
+        "home": "Inicio",
+        "services": "Servicios",
+        "portfolio": "Portafolio",
+        "contact": "Contáctenos"
+      }
+    },
+    "company": {
+      "title": "Empresa",
+      "links": {
+        "about": "Sobre Nosotros",
+        "faq": "Preguntas Frecuentes",
+        "blog": "Blog",
+        "contact": "Contáctenos",
+        "careers": "Oportunidades de Empleo"
+      }
+    },
+    "services": {
+      "title": "Nuestros Servicios",
+      "links": {
+        "webDesign": "Diseño Web",
+        "appDev": "Desarrollo de Aplicaciones",
+        "seo": "SEO y Optimización",
+        "uiDesign": "Diseño de Interfaz de Usuario",
+        "techSupport": "Soporte Técnico"
+      }
+    },
+    "newsletter": {
+      "title": "Boletín Informativo",
+      "description": "Ingresa tu correo electrónico para recibir las últimas noticias, artículos y anuncios.",
+      "placeholder": "Ingresa tu correo electrónico...",
+      "button": "Suscribirse"
+    },
+    "bottom": {
+      "copyright": "©️ 2026 Todos los derechos reservados."
+    }
+  },
+  "hero": {
+    "tag": "Resortes Zar",
+    "title": "Convertimos el acero en Zar",
+    "description": "Una breve descripción del proyecto. Una breve descripción del proyecto. Una breve descripción del proyecto.",
+    "button-1": "Productos",
+    "button-2": "Sobre nosotros"
+  },
+  "stats": [
+    { "value": "50+", "title": "Representantes" },
+    { "value": "20+", "title": "Clientes" },
+    { "value": "500+", "title": "Proyectos exitosos" },
+    { "value": "30+", "title": "Años de experiencia" }
+  ],
+  "intro": {
+    "tag": "Presentación destacada",
+    "title": "Conocimiento, Experiencia, Innovación",
+    "description": "Descripción de la empresa. Descripción de la empresa. Descripción de la empresa. Descripción de la empresa.",
+    "about": "Más sobre nosotros"
+  },
+  "divider": {
+    "about_us": "Sobre nosotros",
+    "products": "Productos",
+    "news": "Noticias",
+    "services": "Servicios",
+    "view_all": "Ver todo"
+  },
+  "views": "visitas",
+  "products": [
+    {
+      "code": "PRD-001",
+      "title": "Lámina principal del muelle Volvo",
+      "description": "La lámina principal del muelle Volvo está fabricada con acero para resortes de alta calidad y se utiliza para aumentar la resistencia del conjunto de ballesta, absorber impactos y prolongar la vida útil del sistema de suspensión.",
+      "views_count": 654,
+      "attributes": [
+        { "key": "Tipo de pieza", "value": "Lámina principal del muelle" },
+        { "key": "Adecuado para", "value": "Muelle Volvo" },
+        { "key": "Material", "value": "Acero aleado para resortes" },
+        { "key": "Flexibilidad", "value": "Alta" },
+        { "key": "Tratamiento térmico", "value": "Temple y revenido" },
+        { "key": "Resistencia", "value": "Resistente a roturas y fatiga" },
+        { "key": "Recubrimiento", "value": "Pintura anticorrosiva" },
+        { "key": "Color", "value": "Amarillo" }
+      ]
+    },
+    {
+      "code": "PRD-002",
+      "title": "Brazo de ballesta trasera Mercedes",
+      "description": "El brazo de ballesta trasera Mercedes está diseñado para vehículos pesados Mercedes-Benz y fabricado con acero para resortes de alta calidad con un tratamiento térmico preciso para soportar cargas pesadas, absorber impactos de carretera y mejorar la seguridad del sistema de suspensión.",
+      "views_count": 1589,
+      "attributes": [
+        { "key": "Tipo de pieza", "value": "Brazo de ballesta trasera" },
+        { "key": "Adecuado para", "value": "Camiones Mercedes-Benz" },
+        { "key": "Material", "value": "Acero aleado para resortes" },
+        { "key": "Tratamiento térmico", "value": "Disponible" },
+        { "key": "Resistencia", "value": "Alta capacidad de carga" },
+        { "key": "Característica", "value": "Absorción de vibraciones y mayor estabilidad" },
+        { "key": "Recubrimiento", "value": "Pintura industrial anticorrosiva" },
+        { "key": "Color", "value": "Amarillo" }
+      ]
+    },
+    {
+      "code": "PRD-003",
+      "title": "Brazo de ballesta enlace Z",
+      "description": "El brazo de ballesta enlace Z está diseñado para sistemas de suspensión de vehículos pesados y semipesados, proporcionando una correcta transmisión de fuerzas, reducción de vibraciones y mayor estabilidad en condiciones de trabajo exigentes.",
+      "views_count": 876,
+      "attributes": [
+        { "key": "Tipo de pieza", "value": "Brazo de ballesta enlace Z" },
+        { "key": "Aplicación", "value": "Sistema de suspensión de camiones y remolques" },
+        { "key": "Material", "value": "Acero aleado para resortes" },
+        { "key": "Casquillo", "value": "Goma resistente" },
+        { "key": "Tratamiento térmico", "value": "Disponible" },
+        { "key": "Característica", "value": "Alta resistencia a presión y fatiga" },
+        { "key": "Recubrimiento", "value": "Pintura electrostática" },
+        { "key": "Color", "value": "Amarillo" }
+      ]
+    },
+    {
+      "code": "PRD-004",
+      "title": "Ballesta parabólica ferroviaria",
+      "description": "La ballesta parabólica ferroviaria cuenta con un diseño de ingeniería para absorber vibraciones, reducir tensiones y aumentar la durabilidad del sistema de suspensión de vagones. Fabricada con acero aleado para resortes y tratamiento térmico estándar.",
+      "views_count": 1245,
+      "attributes": [
+        { "key": "Tipo de pieza", "value": "Ballestaparabólica" },
+        { "key": "Aplicación", "value": "Vagones y equipos ferroviarios" },
+        { "key": "Material", "value": "Acero aleado para resortes 60Si2Mn" },
+        { "key": "Tipo de fabricación", "value": "Parabólica" },
+        { "key": "Tratamiento térmico", "value": "Temple y revenido" },
+        { "key": "Resistencia", "value": "Resistente a fatiga e impactos" },
+        { "key": "Recubrimiento", "value": "Pintura industrial anticorrosiva" },
+        { "key": "Color", "value": "Amarillo" }
+      ]
+    }
+  ],
+  "news": {
+    "button": "Leer más",
+    "items": [
+      {
+        "id": "0",
+        "date": "13 de julio de 2026",
+        "title": "La inteligencia artificial está transformando las industrias modernas",
+        "description": "Las tecnologías de inteligencia artificial están cambiando la forma en que las empresas trabajan, se comunican y desarrollan nuevos productos. Los expertos creen que esta transformación seguirá acelerándose en los próximos años."
+      },
+      {
+        "id": "1",
+        "date": "12 de julio de 2026",
+        "title": "Los mercados globales alcanzan nuevos récords",
+        "description": "Los mercados financieros continúan creciendo mientras los inversores reaccionan a los nuevos cambios económicos."
+      },
+      {
+        "id": "2",
+        "date": "11 de julio de 2026",
+        "title": "Surgen nuevas empresas emergentes de tecnología",
+        "description": "Varias startups están presentando soluciones innovadoras para los problemas cotidianos."
+      },
+      {
+        "id": "3",
+        "date": "10 de julio de 2026",
+        "title": "Las plataformas educativas se vuelven más populares",
+        "description": "Las plataformas de aprendizaje en línea se están convirtiendo en una parte fundamental de la educación moderna."
+      },
+      {
+        "id": "4",
+        "date": "9 de julio de 2026",
+        "title": "Las oficinas del futuro están cambiando",
+        "description": "Las empresas están rediseñando los espacios de trabajo para mejorar la productividad y la colaboración."
+      }
+    ]
+  },
+  "services": [
+    {
+      "title": "Sugerencias y Comentarios",
+      "description": "Comparta con nosotros sus sugerencias, opiniones y comentarios para que podamos ofrecer mejores servicios.",
+      "buttonText": "Enviar Comentario"
+    },
+    {
+      "title": "Solicitud de Representación",
+      "description": "Si desea colaborar con nosotros y obtener una representación, envíenos su información.",
+      "buttonText": "Enviar Solicitud"
+    },
+    {
+      "title": "Accionistas",
+      "description": "Consulte la información de los accionistas, los informes y la documentación relacionada.",
+      "buttonText": "Ver Información"
+    },
+    {
+      "title": "Solicitud de Prácticas",
+      "description": "Si está interesado en realizar unas prácticas en nuestra organización, envíe su solicitud.",
+      "buttonText": "Enviar Solicitud"
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "login": "Login",
+  "search": "Search ...",
+  "name": "Zar Springs",
+  "nav": {
+    "home": "Home",
+    "governance": "Governance",
+    "about": "About Zar",
+    "mission": "Mission",
+    "vision": "Vision",
+    "values": "Values",
+    "policy": "Policy",
+    "management": "Management",
+    "news": "News",
+    "products": "Products",
+    "featuredProducts": "Featured",
+    "tehranProducts": "Zar Tehran",
+    "golpayeganProducts": "Zar Golpayegan",
+    "sistanProducts": "Zar Sistan",
+    "technology": "Technology",
+    "rd": "R&D",
+    "machinery": "Machinery",
+    "quality": "Quality",
+    "lab": "Lab",
+    "qualitySystems": "Quality Systems",
+    "certificates": "Certificates",
+    "training": "Training",
+    "articles": "Articles",
+    "internship": "Internship",
+    "agency": "Agency",
+    "contact": "Contact",
+    "voice": "Customer Voice",
+    "responsibility": "Responsibility",
+    "csr": "Social Responsibility"
+  },
+  "footer": {
+    "brand": {
+      "name": "Zar Springs",
+      "slogan": "Company Slogan",
+      "description": "A brief description of the company's activities, services, and goals is placed here so users can get to know your brand better.",
+      "address": "123 Freedom Street, Tehran"
+    },
+    "quickLinks": {
+      "title": "Quick Links",
+      "links": {
+        "home": "Home",
+        "services": "Services",
+        "portfolio": "Portfolio",
+        "contact": "Contact Us"
+      }
+    },
+    "company": {
+      "title": "Company",
+      "links": {
+        "about": "About Us",
+        "faq": "FAQ",
+        "blog": "Blog",
+        "contact": "Contact Us",
+        "careers": "Career Opportunities"
+      }
+    },
+    "services": {
+      "title": "Our Services",
+      "links": {
+        "webDesign": "Web Design",
+        "appDev": "App Development",
+        "seo": "SEO & Optimization",
+        "uiDesign": "UI/UX Design",
+        "techSupport": "Technical Support"
+      }
+    },
+    "newsletter": {
+      "title": "Newsletter",
+      "description": "Enter your email to receive the latest news, articles, and announcements.",
+      "placeholder": "Enter your email...",
+      "button": "Subscribe"
+    },
+    "bottom": {
+      "copyright": "©️ 2026 All rights reserved."
+    }
+  },
+  "hero": {
+    "tag": "Zar Springs",
+    "title": "We Turn Steel into Zar",
+    "description": "A brief description of the project. A brief description of the project. A brief description of the project.",
+    "button-1": "Products",
+    "button-2": "About Us"
+  },
+  "stats": [
+    { "value": "50+", "title": "Representatives" },
+    { "value": "20+", "title": "Customers" },
+    { "value": "500+", "title": "Successful Projects" },
+    { "value": "30+", "title": "Years of Experience" }
+  ],
+  "intro": {
+    "tag": "Featured Introduction",
+    "title": "Knowledge, Experience, Innovation",
+    "description": "About the Company. About the Company. About the Company. About the Company.",
+    "about": "More about us"
+  },
+  "divider": {
+    "about_us": "about us",
+    "products": "Products",
+    "news": "news",
+    "services": "Services",
+    "view_all": "View All"
+  },
+  "views": "views",
+  "products": [
+    {
+      "code": "PRD-001",
+      "title": "Main Leaf Spring Liner",
+      "description": "The main leaf spring liner is manufactured from high-quality spring steel and is used to increase the strength of the leaf spring assembly, absorb shocks, and extend the service life of the suspension system.",
+      "views_count": 654,
+      "attributes": [
+        { "key": "Part Type", "value": "Main Leaf Spring Liner" },
+        { "key": "Suitable For", "value": "Volvo Leaf Spring" },
+        { "key": "Material", "value": "Alloy Spring Steel" },
+        { "key": "Flexibility", "value": "High" },
+        { "key": "Heat Treatment", "value": "Hardening and Tempering" },
+        { "key": "Strength", "value": "Resistant to Breakage and Fatigue" },
+        { "key": "Coating", "value": "Anti-Rust Paint" },
+        { "key": "Color", "value": "Yellow" }
+      ]
+    },
+    {
+      "code": "PRD-002",
+      "title": "Mercedes Rear Leaf Spring Arm",
+      "description": "The Mercedes rear leaf spring arm is designed for heavy-duty Mercedes-Benz vehicles and is manufactured from high-quality spring steel with precise heat treatment to withstand heavy loads, absorb road impacts, and improve suspension safety.",
+      "views_count": 1589,
+      "attributes": [
+        { "key": "Part Type", "value": "Rear Leaf Spring Arm" },
+        { "key": "Suitable For", "value": "Mercedes-Benz Trucks" },
+        { "key": "Material", "value": "Alloy Spring Steel" },
+        { "key": "Heat Treatment", "value": "Available" },
+        { "key": "Strength", "value": "Heavy Load Capacity" },
+        { "key": "Feature", "value": "Vibration Absorption and Increased Stability" },
+        { "key": "Coating", "value": "Industrial Anti-Corrosion Paint" },
+        { "key": "Color", "value": "Yellow" }
+      ]
+    },
+    {
+      "code": "PRD-003",
+      "title": "Z Link Leaf Spring Arm",
+      "description": "The Z link leaf spring arm is designed for heavy and semi-heavy vehicle suspension systems, providing proper force transfer, vibration reduction, and improved stability under demanding operating conditions.",
+      "views_count": 876,
+      "attributes": [
+        { "key": "Part Type", "value": "Z Link Leaf Spring Arm" },
+        { "key": "Application", "value": "Truck and Trailer Suspension System" },
+        { "key": "Material", "value": "Alloy Spring Steel" },
+        { "key": "Bushing", "value": "High-Resistance Rubber" },
+        { "key": "Heat Treatment", "value": "Available" },
+        { "key": "Feature", "value": "High Resistance Against Pressure and Fatigue" },
+        { "key": "Coating", "value": "Electrostatic Paint" },
+        { "key": "Color", "value": "Yellow" }
+      ]
+    },
+    {
+      "code": "PRD-004",
+      "title": "Railway Parabolic Leaf Spring",
+      "description": "The railway parabolic leaf spring features an engineered design for vibration absorption, stress reduction, and improved durability of wagon suspension systems. Manufactured from alloy spring steel with standard heat treatment.",
+      "views_count": 1245,
+      "attributes": [
+        { "key": "Part Type", "value": "Parabolic Leaf Spring" },
+        { "key": "Application", "value": "Railway Wagons and Equipment" },
+        { "key": "Material", "value": "60Si2Mn Alloy Spring Steel" },
+        { "key": "Manufacturing Type", "value": "Parabolic" },
+        { "key": "Heat Treatment", "value": "Hardening and Tempering" },
+        { "key": "Strength", "value": "Resistant to Fatigue and Impact" },
+        { "key": "Coating", "value": "Industrial Anti-Corrosion Paint" },
+        { "key": "Color", "value": "Yellow" }
+      ]
+    }
+  ],
+  "news": {
+    "button": "Read More",
+    "items": [
+      {
+        "id": "0",
+        "date": "July 13, 2026",
+        "title": "Artificial Intelligence is transforming modern industries",
+        "description": "Artificial intelligence technologies are changing the way companies work, communicate and build new products. Experts believe this transformation will continue to accelerate in the coming years."
+      },
+      {
+        "id": "1",
+        "date": "July 12, 2026",
+        "title": "Global markets reach new records",
+        "description": "Financial markets continue to grow as investors react to new economic changes."
+      },
+      {
+        "id": "2",
+        "date": "July 11, 2026",
+        "title": "New technology startups emerge",
+        "description": "Several startups are introducing innovative solutions for everyday problems."
+      },
+      {
+        "id": "3",
+        "date": "July 10, 2026",
+        "title": "Education platforms become popular",
+        "description": "Online learning platforms are becoming a major part of modern education."
+      },
+      {
+        "id": "4",
+        "date": "July 9, 2026",
+        "title": "Future offices are changing",
+        "description": "Companies are redesigning workplaces to improve productivity and collaboration."
+      }
+    ]
+  },
+  "services": [
+    {
+      "title": "Suggestions & Feedback",
+      "description": "Share your suggestions, feedback, and comments with us so we can provide better services.",
+      "buttonText": "Submit Feedback"
+    },
+    {
+      "title": "Agency Request",
+      "description": "If you are interested in partnering with us and obtaining a dealership/agency, please submit your information.",
+      "buttonText": "Submit Request"
+    },
+    {
+      "title": "Shareholders",
+      "description": "View shareholder information, reports, and related documents.",
+      "buttonText": "View Information"
+    },
+    {
+      "title": "Internship Application",
+      "description": "If you are interested in completing an internship with our organization, submit your application.",
+      "buttonText": "Apply Now"
+    }
+  ]
+}

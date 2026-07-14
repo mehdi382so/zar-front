@@ -1,0 +1,28 @@
+{
+  "name": "zar-front",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxt/icon": "^2.2.4",
+    "@nuxtjs/i18n": "^10.4.0",
+    "@tailwindcss/vite": "^4.3.1",
+    "lucide": "^1.21.0",
+    "lucide-vue-next": "^1.0.0",
+    "nuxi": "^3.36.1",
+    "nuxt": "^4.4.8",
+    "tailwindcss": "^4.3.1",
+    "vue": "^3.5.38",
+    "vue-i18n": "^11.4.6",
+    "vue-router": "^5.1.0"
+  },
+  "devDependencies": {
+    "@iconify-json/uil": "^1.2.3"
+  }
+}

@@ -1,0 +1,180 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+    --theme-01: #FFFFFF;
+    --theme-02: #FAFAFA;
+    --theme-03: #F5F5F5;
+    --theme-04: #E5E5E5;
+    --theme-05: #D4D4D4;
+    --theme-06: #A3A3A3;
+    --theme-07: #737373;
+    --theme-08: #525252;
+    --theme-09: #404040;
+    --theme-10: #262626;
+    --theme-11: #171717;
+    --theme-12: #0A0A0A;
+
+    --button-01: #432dd7;
+    --hover-button-01: #372aac;
+
+    --icon: #155dfc;
+    --divider: #155dfc;
+
+    --tag-blue: #dbeafe;
+
+    --just-white: #ffffff;
+    --just-gray: #A3A3A3;
+    --just-black: #000000;
+    --just-yellow: #f0b100; 
+    --overlay: #00000099;
+}
+
+.dark {
+    --theme-01: #000000;
+    --theme-02: #0A0A0A;
+    --theme-03: #171717;
+    --theme-04: #262626;
+    --theme-05: #373737;
+    --theme-06: #525252;
+    --theme-07: #8A8A8A;
+    --theme-08: #A3A3A3;
+    --theme-09: #D4D4D4;
+    --theme-10: #E5E5E5;
+    --theme-11: #F5F5F5;
+    --theme-12: #FAFAFA;
+
+    --button-01: #432dd7;
+    --hover-button-01: #372aac;
+
+    --icon: #51a2ff;
+    --divider: #155dfc;
+
+    --tag-blue: oklch(62.3% 0.214 259.815);
+
+    --just-white: #ffffff;
+    --just-gray: #A3A3A3;
+    --just-black: #000000;
+    --just-yellow: #f0b100;
+    --overlay: #00000099;
+}
+
+/* ========== Persian Font (Vazir) ========== */
+
+.vazir-thin { font-family: vazir-thin; }
+@font-face {
+    font-family: vazir-thin;
+    src: url("./../fonts/Vazir/Vazir-Thin.ttf");
+} 
+
+.vazir-light { font-family: vazir-light; }
+@font-face {
+    font-family: vazir-light;
+    src: url("./../fonts/Vazir/Vazir-Light.ttf");
+}
+
+.vazir { font-family: vazir; }
+@font-face {
+    font-family: vazir;
+    src: url("./../fonts/Vazir/Vazir.ttf");
+}
+
+.vazir-medium { font-family: vazir-medium; }
+@font-face {
+    font-family: vazir-medium;
+    src: url("./../fonts/Vazir/Vazir-Medium.ttf");
+}
+
+.vazir-bold { font-family: vazir-bold; }
+@font-face {
+    font-family: vazir-bold;
+    src: url("./../fonts/Vazir/Vazir-Bold.ttf");
+}
+
+/* ========== Persian Number Font (Vazir) ========== */
+
+.vazir-digit-thin { font-family: vazir-digit-thin; }
+@font-face {
+    font-family: vazir-digit-thin;
+    src: url("./../fonts/Vazir/Farsi-Digits-Without-Latin/Vazir-Thin-FD-WOL.ttf");
+}
+
+.vazir-digit-light { font-family: vazir-digit-light; }
+@font-face {
+    font-family: vazir-digit-light;
+    src: url("./../fonts/Vazir/Farsi-Digits-Without-Latin/Vazir-Light-FD-WOL.ttf");
+}
+
+.vazir-digit { font-family: vazir-digit; }
+@font-face {
+    font-family: vazir-digit;
+    src: url("./../fonts/Vazir/Farsi-Digits-Without-Latin/Vazir-FD-WOL.ttf");
+}
+
+.vazir-digit-medium { font-family: vazir-digit-medium; }
+@font-face {
+    font-family: vazir-digit-medium;
+    src: url("./../fonts/Vazir/Farsi-Digits-Without-Latin/Vazir-Medium-FD-WOL.ttf");
+}
+
+.vazir-digit-bold { font-family: vazir-digit-bold; }
+@font-face {
+    font-family: vazir-digit-bold;
+    src: url("./../fonts/Vazir/Farsi-Digits-Without-Latin/Vazir-Bold-FD-WOL.ttf");
+}
+
+/* ========== English Font (Roboto) ========== */
+
+.robotoCondensed-thin { font-family: RobotoCondensed-Thin; }
+@font-face {
+    font-family: RobotoCondensed-Thin;
+    src: url("./../fonts/Roboto-Condensed/RobotoCondensed-Thin.ttf");
+}
+
+.robotoCondensed-extralight { font-family: RobotoCondensed-ExtraLight; }
+@font-face {
+    font-family: RobotoCondensed-ExtraLight;
+    src: url("./../fonts/Roboto-Condensed/RobotoCondensed-ExtraLight.ttf");
+}
+
+.robotoCondensed-light { font-family: RobotoCondensed-Light; }
+@font-face {
+    font-family: RobotoCondensed-Light;
+    src: url("./../fonts/Roboto-Condensed/RobotoCondensed-Light.ttf");
+}
+
+.robotoCondensed-regular { font-family: RobotoCondensed-Regular; }
+@font-face {
+    font-family: RobotoCondensed-Regular;
+    src: url("./../fonts/Roboto-Condensed/RobotoCondensed-Regular.ttf");
+}
+
+.robotoCondensed-medium { font-family: RobotoCondensed-Medium; }
+@font-face {
+    font-family: robotoCondensed-medium;
+    src: url("./../fonts/Roboto-Condensed/RobotoCondensed-Medium.ttf");
+}
+
+.robotoCondensed-semibold { font-family: RobotoCondensed-SemiBold; }
+@font-face {
+    font-family: RobotoCondensed-SemiBold;
+    src: url("./../fonts/Roboto-Condensed/RobotoCondensed-SemiBold.ttf");
+}
+
+.robotoCondensed-bold { font-family: RobotoCondensed-Bold; }
+@font-face {
+    font-family: RobotoCondensed-Bold;
+    src: url("./../fonts/Roboto-Condensed/RobotoCondensed-Bold.ttf");
+}
+
+.robotoCondensed-extrabold { font-family: RobotoCondensed-ExtraBold; }
+@font-face {
+    font-family: RobotoCondensed-ExtraBold;
+    src: url("./../fonts/Roboto-Condensed/RobotoCondensed-ExtraBold.ttf");
+}
+
+.robotoCondensed-black { font-family: RobotoCondensed-Black; }
+@font-face {
+    font-family: RobotoCondensed-Black;
+    src: url("./../fonts/Roboto-Condensed/RobotoCondensed-Black.ttf");
+}
