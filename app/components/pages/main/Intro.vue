@@ -25,7 +25,7 @@ const { localeProperties } = useI18n()
 
           <div>
             <NuxtLink
-              to="/about"
+              to=""
               class="text-(--just-white) bg-(--button-01) inline-flex items-center gap-2 rounded-lg px-6 py-3 text-sm font-medium transition hover:bg-(--hover-button-01)"
             >
               <ChevronLeft v-if="localeProperties.dir === 'rtl'" class="w-4 h-4 shrink-0" />
@@ -38,12 +38,13 @@ const { localeProperties } = useI18n()
         <!-- Image -->
         <div class="w-full lg:w-3/5">
           <img
-            src="../../../assets/images/banners/banner-01.png"
+            src="../../../assets/images/banners/banner-02.png"
             alt="About"
-            class="h-full min-h-80 w-full object-cover"
+            class="rtl:scale-x-[-1] h-full min-h-80 w-full object-cover"
           />
         </div>
       </div>
     </div>
   </section>
 </template>
+about

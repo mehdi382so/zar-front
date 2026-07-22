@@ -6,7 +6,7 @@
         <div class="order-1">
           <img
             :src="product.image"
-            :alt="t(product.title)"
+            :alt="product.title"
             class="h-full w-full rounded-2xl object-cover"
           />
         </div>
@@ -14,8 +14,8 @@
         <!-- Content -->
         <div class="order-2 flex flex-col justify-between">
           <div>
-            <h2 class="text-2xl font-extrabold text-(--theme-10) md:text-3xl lg:text-4xl">{{ t(product.title) }}</h2>
-            <p class="mt-4 text-sm leading-8 text-(--theme-08) md:text-base">{{ t(product.description) }}</p>
+            <h2 class="text-2xl font-extrabold text-(--theme-10) md:text-3xl lg:text-4xl">{{ product.title }}</h2>
+            <p class="mt-4 text-sm leading-8 text-(--theme-08) md:text-base">{{ product.description }}</p>
             
             <!-- Attributes -->
             <div class="mt-6 flex flex-wrap gap-3">
@@ -24,14 +24,14 @@
                 :key="attr.key"
                 class="rounded-lg border border-(--theme-05) bg-(--theme-04)/60 px-3 py-2 text-sm font-medium text-(--theme-10) backdrop-blur-sm"
               >
-                {{ t(attr.key) }} : {{ t(attr.value) }}
+                {{ attr.key }} : {{ attr.value }}
               </span>
             </div>
 
             <!-- Views -->
               <div class="mt-6 flex items-center gap-2 text-(--theme-08)">
                 <Eye class="h-5 w-5 text-(--theme-08)" />
-                <span>{{ product.views_count }} {{ t("views") }}</span>
+                <span>{{ product.views_count }} {{ "views" }}</span>
               </div>
             </div>
             

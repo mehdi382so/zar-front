@@ -25,7 +25,7 @@ import FeaturedNewsCard from "./FeaturedNewsCard.vue"
 import NewsCard from "./NewsCard.vue"
 import { useNews } from "~/composables/useNews"
 
-const allNews = useNews()
+const allNews = await useNews()
 
 const featuredNews = allNews[0]
 const newsList = allNews.slice(1)

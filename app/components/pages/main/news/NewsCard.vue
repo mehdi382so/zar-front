@@ -23,7 +23,7 @@
           text-(--theme-07) mb-2"
         >
           <CalendarDays class="w-3.5 h-3.5 text-(--theme-07)" />
-          <span>{{ t(news.date) }}</span>
+          <span>{{ news.date }}</span>
         </div>
 
         <h3
@@ -34,7 +34,7 @@
           text-(--theme-10)
           mb-1"
         >
-          {{ t(news.title) }}
+          {{ news.title }}
         </h3>
 
         <p
@@ -43,7 +43,7 @@
           text-(--theme-07)
           line-clamp-2"
         >
-          {{ t(news.description) }}
+          {{ news.description }}
         </p>
       </div>
     </div>

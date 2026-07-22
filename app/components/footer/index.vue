@@ -49,3 +49,4 @@ const serviceLinks = computed(() => [
     </div>
   </footer>
 </template>
+about

@@ -21,7 +21,7 @@ import ProductHero from "./ProductHero.vue";
 import ProductGrid from "./ProductGrid.vue";
 import { useProducts } from "~/composables/useProducts";
 
-const products = useProducts();
+const products = await useProducts();
 const visibleProducts = computed(() => products.slice(0, 4));
 
 const selectedIndex = ref(0);

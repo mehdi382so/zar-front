@@ -19,14 +19,14 @@
         text-(--theme-07) mb-3"
       >
         <CalendarDays class="w-4 h-4 text-(--theme-07)" />
-        <span>{{ t(news.date) }}</span>
+        <span>{{ news.date }}</span>
       </div>
 
       <h2
         class="text-2xl max-lg:text-xl
         max-md:text-lg font-bold text-(--theme-10) mb-3"
       >
-        {{ t(news.title) }}
+        {{ news.title }}
       </h2>
 
       <p
@@ -38,7 +38,7 @@
         line-clamp-3
         mb-auto"
       >
-        {{ t(news.description) }}
+        {{ news.description }}
       </p>
 
       <button
@@ -47,7 +47,7 @@
         text-purple-400 hover:text-purple-600
         transition-colors duration-300"
       >
-        <span>{{ t("news.button") }}</span>
+        <span class="cursor-pointer">{{ t("news.button") }}</span>
 
         <ChevronLeft
           v-if="localeProperties.dir === 'rtl'"

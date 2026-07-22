@@ -8,7 +8,7 @@
     <div class="relative m-2 h-28 overflow-hidden rounded-2xl sm:h-36 md:h-44">
       <img
         :src="product.image"
-        :alt="t(product.title)"
+        :alt="product.title"
         class="h-full w-full rounded-2xl object-cover transition duration-300 hover:scale-105"
       />
 
@@ -21,8 +21,8 @@
 
     <!-- Content -->
     <div class="p-3 sm:p-4">
-      <h3 class="line-clamp-1 text-sm font-bold text-(--theme-10) sm:text-base md:text-lg">{{ t(product.title) }}</h3>
-      <p class="mt-1 line-clamp-1 text-xs text-(--theme-07) sm:text-sm">{{ t(product.description) }}</p>
+      <h3 class="line-clamp-1 text-sm font-bold text-(--theme-10) sm:text-base md:text-lg">{{ product.title }}</h3>
+      <p class="mt-1 line-clamp-1 text-xs text-(--theme-07) sm:text-sm">{{ product.description }}</p>
         
       <!-- Tags -->
       <div class="relative mt-4">
@@ -32,7 +32,7 @@
             :key="attr.key"
             class="rounded-lg border border-(--theme-05) bg-(--theme-04)/60 px-3 py-2 text-sm font-medium text-(--theme-10) backdrop-blur-sm"
           >
-            {{ t(attr.key) }} : {{ t(attr.value) }}
+            {{ attr.key }} : {{ attr.value }}
           </span>
         </div>
 

@@ -42,5 +42,5 @@
 </template>
 
 <style scoped>
-.set-bg { background-image: url("../../../assets/images/banners/banner-01.png"); }
+.set-bg { background-image: url("../../../assets/images/banners/banner-02.png"); }
 </style>
